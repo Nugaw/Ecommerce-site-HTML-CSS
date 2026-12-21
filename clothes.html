@@ -1,142 +1,213 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Amazon Lookalike </title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
-        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
-        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>Clothing - Amazon Lookalike</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="clothes.css">
 </head>
-
 <body>
     <header>
         <div class="nav-bar">
-
-            <div class="nav-logo border"> <!--multiple class -->
-                <div class="logo">
-
-                </div>
-            </div>
+            <div class="nav-logo border"><div class="logo"></div></div>
             <div class="nav-address border">
                 <p class="add-first">Deliver to</p>
-                <div class="add_icon">
-                    <i class="fa-solid fa-location-dot"></i><span class="add-second">Nepal</span>
-
-                </div>
-
+                <div class="add_icon"><i class="fa-solid fa-location-dot"></i><span class="add-second">Nepal</span></div>
             </div>
-            <div class="nav-search ">
-                <select class="search-select">
-                    <option>all</option>
-                </select>
+            <div class="nav-search">
+                <select class="search-select"><option>all</option><option>Clothing</option></select>
                 <input placeholder="Search Amazon" class="search-input">
-                <div class="search-icon">
-                    <i class="fa-solid fa-magnifying-glass"></i>
-
-                </div>
-
+                <div class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
             </div>
-            <div class="nav-signin border">
-                <p class="nav-first"><span>Hello sign in</span></p>
-                <p class="nav-second">Account & list</p>
-
-            </div>
-            <div class="nav-return border">
-                <p class="nav-first"><span>Returns</span></p>
-                <p class="nav-second">& Orders</p>
-
-            </div>
-            <div class="nav-cart border">
-                <i class="fa-solid fa-cart-shopping"></i>Cart
-
-
-            </div>
-
+            <div class="nav-signin border"><p class="nav-first"><span>Hello sign in</span></p><p class="nav-second">Account &amp; list</p></div>
+            <div class="nav-return border"><p class="nav-first"><span>Returns</span></p><p class="nav-second">&amp; Orders</p></div>
+            <div class="nav-cart border"><i class="fa-solid fa-cart-shopping"></i> Cart</div>
         </div>
         <div class="panel">
-            <div class="panel-all">
-                <i class="fa-solid fa-bars"></i>
-                ALL
-            </div>
-            <div class="panel-ops">
-                <p>Today's Deal</p>
-                <p>Customer Service</p>
-                <p>Registry</p>
-                <p>Gift Cards</p>
-                <p>Sell</p>
-            </div>
-
-
-
-            <div class="panel-deals">
-                Shop Deals in Electronics
-            </div>
+            <div class="panel-all"><i class="fa-solid fa-bars"></i> ALL</div>
+            <div class="panel-ops"><p>Today's Deal</p><p>Customer Service</p><p>Registry</p><p>Gift Cards</p><p>Sell</p></div>
+            <div class="panel-deals">Shop Deals in Clothing</div>
         </div>
     </header>
-  
+
+    <main class="clothes-page">
+        <div class="breadcrumb"><a href="index.html">Home</a> &gt; Clothing</div>
+        <div class="page-heading">
+            <h1>Clothing</h1>
+            <p class="heading-description">Space for a short category description.</p>
+        </div>
+
+        <div class="catalog-layout">
+            <aside class="sidebar">
+                <div class="filter-section">
+                    <h3>Department</h3>
+                    <a href="#">Men</a><a href="#">Women</a><a href="#">Boys</a><a href="#">Girls</a><a href="#">Baby</a>
+                </div>
+                <div class="filter-section">
+                    <h3>Clothing Type</h3>
+                    <label><input type="checkbox"> T-Shirts</label>
+                    <label><input type="checkbox"> Shirts</label>
+                    <label><input type="checkbox"> Hoodies</label>
+                    <label><input type="checkbox"> Jackets</label>
+                    <label><input type="checkbox"> Sweaters</label>
+                    <label><input type="checkbox"> Jeans</label>
+                    <label><input type="checkbox"> Trousers</label>
+                    <label><input type="checkbox"> Shorts</label>
+                </div>
+                <div class="filter-section">
+                    <h3>Price</h3>
+                    <label><input type="checkbox"> Under $25</label>
+                    <label><input type="checkbox"> $25 to $50</label>
+                    <label><input type="checkbox"> $50 to $100</label>
+                    <label><input type="checkbox"> $100 &amp; above</label>
+                    <div class="price-inputs"><input type="text" placeholder="Min"><span>-</span><input type="text" placeholder="Max"></div>
+                </div>
+                <div class="filter-section">
+                    <h3>Size</h3>
+                    <div class="size-options">
+                        <label><input type="checkbox"> XS</label><label><input type="checkbox"> S</label>
+                        <label><input type="checkbox"> M</label><label><input type="checkbox"> L</label>
+                        <label><input type="checkbox"> XL</label><label><input type="checkbox"> XXL</label>
+                    </div>
+                </div>
+                <div class="filter-section">
+                    <h3>Customer Reviews</h3>
+                    <a class="stars" href="#">★★★★★ &amp; Up</a>
+                    <a class="stars" href="#">★★★★☆ &amp; Up</a>
+                    <a class="stars" href="#">★★★☆☆ &amp; Up</a>
+                </div>
+                <div class="filter-section">
+                    <h3>Brand</h3>
+                    <label><input type="checkbox"> Brand name 1</label>
+                    <label><input type="checkbox"> Brand name 2</label>
+                    <label><input type="checkbox"> Brand name 3</label>
+                    <label><input type="checkbox"> Brand name 4</label>
+                </div>
+                <div class="filter-section">
+                    <h3>Colour</h3>
+                    <div class="color-options">
+                        <span class="color black"></span><span class="color white"></span>
+                        <span class="color grey"></span><span class="color blue"></span>
+                        <span class="color red"></span><span class="color green"></span>
+                        <span class="color brown"></span><span class="color yellow"></span>
+                    </div>
+                </div>
+            </aside>
+
+            <section class="products-area">
+                <div class="results-bar"><p>Results for <strong>Clothing</strong></p>
+                    <select><option>Sort by: Featured</option><option>Price: Low to High</option><option>Price: High to Low</option><option>Customer Reviews</option></select>
+                </div>
+                <div class="category-strip">
+                    <div class="category-box"><div class="category-image"></div><p>Men's Clothing</p></div>
+                    <div class="category-box"><div class="category-image"></div><p>Women's Clothing</p></div>
+                    <div class="category-box"><div class="category-image"></div><p>Kids' Clothing</p></div>
+                    <div class="category-box"><div class="category-image"></div><p>Accessories</p></div>
+                    <div class="category-box"><div class="category-image"></div><p>Shoes</p></div>
+                </div>
+                <h2 class="section-title">Featured Clothing</h2>
+                <div class="product-grid">
+                    <article class="product-card">
+                        <div class="product-image"></div>
+                        <h3>Product name</h3>
+                        <p class="product-description">Space for product description.</p>
+                        <p class="product-rating">★★★★☆ <span>Customer reviews</span></p>
+                        <p class="product-price">$00.00</p>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-image"></div>
+                        <h3>Product name</h3>
+                        <p class="product-description">Space for product description.</p>
+                        <p class="product-rating">★★★★☆ <span>Customer reviews</span></p>
+                        <p class="product-price">$00.00</p>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-image"></div>
+                        <h3>Product name</h3>
+                        <p class="product-description">Space for product description.</p>
+                        <p class="product-rating">★★★★☆ <span>Customer reviews</span></p>
+                        <p class="product-price">$00.00</p>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-image"></div>
+                        <h3>Product name</h3>
+                        <p class="product-description">Space for product description.</p>
+                        <p class="product-rating">★★★★☆ <span>Customer reviews</span></p>
+                        <p class="product-price">$00.00</p>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-image"></div>
+                        <h3>Product name</h3>
+                        <p class="product-description">Space for product description.</p>
+                        <p class="product-rating">★★★★☆ <span>Customer reviews</span></p>
+                        <p class="product-price">$00.00</p>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-image"></div>
+                        <h3>Product name</h3>
+                        <p class="product-description">Space for product description.</p>
+                        <p class="product-rating">★★★★☆ <span>Customer reviews</span></p>
+                        <p class="product-price">$00.00</p>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-image"></div>
+                        <h3>Product name</h3>
+                        <p class="product-description">Space for product description.</p>
+                        <p class="product-rating">★★★★☆ <span>Customer reviews</span></p>
+                        <p class="product-price">$00.00</p>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-image"></div>
+                        <h3>Product name</h3>
+                        <p class="product-description">Space for product description.</p>
+                        <p class="product-rating">★★★★☆ <span>Customer reviews</span></p>
+                        <p class="product-price">$00.00</p>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-image"></div>
+                        <h3>Product name</h3>
+                        <p class="product-description">Space for product description.</p>
+                        <p class="product-rating">★★★★☆ <span>Customer reviews</span></p>
+                        <p class="product-price">$00.00</p>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-image"></div>
+                        <h3>Product name</h3>
+                        <p class="product-description">Space for product description.</p>
+                        <p class="product-rating">★★★★☆ <span>Customer reviews</span></p>
+                        <p class="product-price">$00.00</p>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-image"></div>
+                        <h3>Product name</h3>
+                        <p class="product-description">Space for product description.</p>
+                        <p class="product-rating">★★★★☆ <span>Customer reviews</span></p>
+                        <p class="product-price">$00.00</p>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-image"></div>
+                        <h3>Product name</h3>
+                        <p class="product-description">Space for product description.</p>
+                        <p class="product-rating">★★★★☆ <span>Customer reviews</span></p>
+                        <p class="product-price">$00.00</p>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+
     <footer>
-        <div class="foot-panel1">
-            <a href="#">Back To top</a>
-
-        </div>
+        <div class="foot-panel1"><a href="#">Back To top</a></div>
         <div class="foot-panel2">
-            <ul>
-                <p>Get to know us</p>
-                <a>Careers</a>
-                <a>Blog</a>
-                <a>Investor Relation</a>
-
-            </ul>
-            <ul>
-                <p>Get to know us</p>
-                <a>Careers</a>
-                <a>Blog</a>
-                <a>Investor Relation</a>
-
-            </ul>
-            <ul>
-                <p>Get to know us</p>
-                <a>Careers</a>
-                <a>Blog</a>
-                <a>Investor Relation</a>
-
-            </ul>
-            <ul>
-                <p>Get to know us</p>
-                <a>Careers</a>
-                <a>Blog</a>
-                <a>Investor Relation</a>
-
-            </ul>
+            <ul><p>Get to know us</p><a>Careers</a><a>Blog</a><a>Investor Relation</a></ul>
+            <ul><p>Get to know us</p><a>Careers</a><a>Blog</a><a>Investor Relation</a></ul>
+            <ul><p>Get to know us</p><a>Careers</a><a>Blog</a><a>Investor Relation</a></ul>
+            <ul><p>Get to know us</p><a>Careers</a><a>Blog</a><a>Investor Relation</a></ul>
         </div>
-        <div class="foot-panel3">
-            <div class="logo">
-
-            </div>
-        </div>
-        <div class="foot-panel4">
-            <div class="pages">
-                <a>
-                    Conditions of Use
-
-                </a>
-                <a>
-                    Privacy Notice
-
-                </a>
-                <a>
-                    Your ads Choices
-
-                </a>
-            </div>
-            <div class="copyright">
-                Amazon Inc
-            </div>
-        </div>
+        <div class="foot-panel3"><div class="logo"></div></div>
+        <div class="foot-panel4"><div class="pages"><a>Conditions of Use</a><a>Privacy Notice</a><a>Your ads Choices</a></div><div class="copyright">Amazon Inc</div></div>
     </footer>
 </body>
-
 </html>
