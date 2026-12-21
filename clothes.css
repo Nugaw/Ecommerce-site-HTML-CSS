@@ -1,0 +1,159 @@
+/* Clothes page CSS */
+
+/* Main page */
+.clothes-page {
+    background-color: #e2e7e6;
+    padding: 20px;
+}
+
+.page-title {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.page-title p {
+    color: #565959;
+    margin-top: 8px;
+}
+
+/* Left side and right side */
+.main-content {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Left filter section */
+.left-side {
+    background-color: white;
+    width: 18%;
+    padding: 15px;
+}
+
+.left-side h3 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.left-side p {
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.left-side a {
+    color: black;
+    text-decoration: none;
+}
+
+.left-side input {
+    margin-right: 5px;
+}
+
+.left-side hr {
+    margin: 15px 0;
+    border: 1px solid #dddddd;
+}
+
+/* Right product section */
+.right-side {
+    background-color: white;
+    width: 79%;
+    padding: 15px;
+}
+
+.sort-bar {
+    display: flex;
+    justify-content: space-between;
+    background-color: #f3f3f3;
+    padding: 12px;
+    margin-bottom: 20px;
+}
+
+.sort-bar select {
+    padding: 5px;
+}
+
+/* Small category boxes */
+.category-section {
+    display: flex;
+    justify-content: space-evenly;
+    margin: 15px 0 25px;
+}
+
+.category-box {
+    width: 22%;
+    background-color: white;
+    border: 1px solid #dddddd;
+    padding: 10px;
+    text-align: center;
+}
+
+.category-image {
+    height: 100px;
+    background-color: #e2e7e6;
+    margin-bottom: 10px;
+}
+
+/* Product boxes */
+.product-section {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.product-box {
+    width: 28%;
+    background-color: white;
+    border: 1px solid #dddddd;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+.product-image {
+    height: 200px;
+    background-color: #e2e7e6;
+    margin-bottom: 10px;
+}
+
+.product-box h4 {
+    margin: 8px 0;
+}
+
+.product-box p {
+    font-size: 13px;
+    margin: 8px 0;
+    color: #565959;
+}
+
+.stars {
+    color: #de7921 !important;
+}
+
+/* Smaller screens */
+@media (max-width: 700px) {
+    .main-content {
+        display: block;
+    }
+
+    .left-side {
+        width: auto;
+        margin-bottom: 20px;
+    }
+
+    .right-side {
+        width: auto;
+    }
+
+    .product-box {
+        width: 42%;
+    }
+
+    .category-section {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .category-box {
+        width: 40%;
+    }
+}
